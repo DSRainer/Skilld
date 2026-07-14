@@ -1,0 +1,97 @@
+{
+  "id": "user_3FoA9gHm5t3PBisutVyQqcuzApi",
+  "object": "user",
+  "username": null,
+  "first_name": "Rainer",
+  "last_name": "Rodrigues",
+  "locale": null,
+  "image_url": "https://img.clerk.com/eyJ0eXBlIjoicHJveHkiLCJzcmMiOiJodHRwczovL2ltYWdlcy5jbGVyay5kZXYvb2F1dGhfZ29vZ2xlL2ltZ18zRm9BOWx0c1NHOWxsa1F6cUVRMk5QOU12clEifQ",
+  "has_image": true,
+  "primary_email_address_id": "idn_3FoA8bYr90c7fBqn9UhERa53jGx",
+  "primary_phone_number_id": null,
+  "primary_web3_wallet_id": null,
+  "password_enabled": false,
+  "two_factor_enabled": false,
+  "totp_enabled": false,
+  "backup_code_enabled": false,
+  "email_addresses": [
+    {
+      "id": "idn_3FoA8bYr90c7fBqn9UhERa53jGx",
+      "object": "email_address",
+      "email_address": "sahilrodrigues222@gmail.com",
+      "reserved": false,
+      "verification": {
+        "object": "verification_from_oauth",
+        "status": "verified",
+        "strategy": "from_oauth_google",
+        "attempts": null,
+        "expire_at": null
+      },
+      "linked_to": [
+        {
+          "type": "oauth_google",
+          "id": "idn_3FoA8YPE5vBd95MdNjvPKzwd7nJ"
+        }
+      ],
+      "matches_sso_connection": false,
+      "created_at": 1782730889045,
+      "updated_at": 1782730898167
+    }
+  ],
+  "phone_numbers": [],
+  "web3_wallets": [],
+  "passkeys": [],
+  "external_accounts": [
+    {
+      "object": "external_account",
+      "id": "eac_3FoA8dy0Ju6Pah0gbWHOCgQF80o",
+      "provider": "oauth_google",
+      "identification_id": "idn_3FoA8YPE5vBd95MdNjvPKzwd7nJ",
+      "provider_user_id": "101273664991422012302",
+      "approved_scopes": "email https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile openid profile",
+      "email_address": "sahilrodrigues222@gmail.com",
+      "email_address_verified": true,
+      "first_name": "Rainer",
+      "last_name": "Rodrigues",
+      "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocKQr-e3NZwIfy95YqAZaNOqv9SUTzZX9if3gIutWnWABSSG6eLZVA=s1000-c",
+      "image_url": "https://img.clerk.com/eyJ0eXBlIjoicHJveHkiLCJzcmMiOiJodHRwczovL2xoMy5nb29nbGV1c2VyY29udGVudC5jb20vYS9BQ2c4b2NLUXItZTNOWndJZnk5NVlxQVphTk9xdjlTVVR6Wlg5aWYzZ0l1dFduV0FCU1NHNmVMWlZBPXMxMDAwLWMiLCJzIjoiWFNBZllhQTRIWFhwc2VIbWlmVGd5VzNDQ1R4WUJScGZjNkQ3alpQbDducyJ9",
+      "username": null,
+      "phone_number": null,
+      "public_metadata": {},
+      "label": null,
+      "created_at": 1782730889031,
+      "updated_at": 1782730889031,
+      "verification": {
+        "object": "verification_oauth",
+        "status": "verified",
+        "strategy": "oauth_google",
+        "attempts": null,
+        "expire_at": 1782731484275
+      }
+    }
+  ],
+  "saml_accounts": [],
+  "enterprise_accounts": [],
+  "password_last_updated_at": null,
+  "public_metadata": {},
+  "private_metadata": {},
+  "unsafe_metadata": {},
+  "external_id": null,
+  "last_sign_in_at": 1782730898171,
+  "banned": false,
+  "locked": false,
+  "lockout_expires_in_seconds": null,
+  "verification_attempts_remaining": 100,
+  "created_at": 1782730898158,
+  "updated_at": 1782730898179,
+  "delete_self_enabled": true,
+  "bypass_client_trust": false,
+  "create_organization_enabled": true,
+  "last_active_at": 1782730898158,
+  "mfa_enabled_at": null,
+  "mfa_disabled_at": null,
+  "legal_accepted_at": null,
+  "requires_password_reset": false,
+  "deprovisioned": false,
+  "profile_image_url": "https://images.clerk.dev/oauth_google/img_3FoA9ltsSG9llkQzqEQ2NP9MvrQ"
+}
